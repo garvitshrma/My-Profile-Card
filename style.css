@@ -1,0 +1,23 @@
+.card {
+    display: flex;
+    border: 12px solid rgb(255, 0, 242);
+    padding: 25px;
+    justify-content: space-evenly;
+    background-color: rgb(15, 255, 211);
+    width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
+    text-align: center;
+
+}
+
+img{
+    border-radius: 20px;
+    border: 7px solid rgb(0, 195, 255);
+}
+
+.details {
+    
+}
+
